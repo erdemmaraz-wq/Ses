@@ -1,0 +1,2 @@
+# Ses
+Sesin geldiği matematik 
